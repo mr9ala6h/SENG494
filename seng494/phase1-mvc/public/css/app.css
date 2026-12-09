@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; color: #1f2933; background: #f5f7fa; }
+a { color: #0b6e75; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: .8rem 1.5rem; background: #0b6e75; color: #fff; }
+.topbar a, .topbar .link { color: #fff; text-decoration: none; margin-left: 1rem; }
+.brand { font-weight: 700; margin-left: 0 !important; }
+.container { max-width: 1050px; margin: 2rem auto; padding: 0 1rem; }
+.footer { text-align: center; color: #7b8794; padding: 2rem 0; }
+.page-head { display: flex; justify-content: space-between; align-items: center; }
+.muted { color: #7b8794; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: .6rem .7rem; border-bottom: 1px solid #e4e7eb; text-align: left; vertical-align: top; }
+th { background: #eef2f5; font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; }
+.card { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.08); max-width: 620px; }
+.card.narrow { max-width: 380px; }
+label { display: block; margin-bottom: 1rem; font-weight: 600; }
+input, select { display: block; width: 100%; margin-top: .3rem; padding: .55rem; border: 1px solid #cbd2d9; border-radius: 5px; font: inherit; font-weight: 400; }
+.row { display: flex; gap: 1rem; } .row label { flex: 1; }
+.btn { display: inline-block; background: #0b6e75; color: #fff; border: 0; padding: .6rem 1.1rem; border-radius: 5px; cursor: pointer; text-decoration: none; font: inherit; }
+.link { background: none; border: 0; padding: 0; cursor: pointer; font: inherit; color: #0b6e75; text-decoration: underline; }
+.link.danger { color: #c53030; }
+.inline { display: inline; }
+.actions a { margin-right: .6rem; }
+.form-actions { display: flex; gap: 1rem; align-items: center; }
+.field-error { display: block; color: #c53030; font-weight: 400; font-size: .88rem; margin-top: .25rem; }
+.alert { padding: .8rem 1rem; border-radius: 5px; margin-bottom: 1rem; }
+.alert.success { background: #e3f9e5; color: #1d6f2a; }
+.alert.error { background: #ffe3e3; color: #a61b1b; }
+.badge { padding: .15rem .5rem; border-radius: 99px; font-size: .8rem; background: #e4e7eb; }
+.badge.scheduled { background: #dceefb; color: #0b4f8a; }
+.badge.completed { background: #e3f9e5; color: #1d6f2a; }
+.badge.cancelled { background: #ffe3e3; color: #a61b1b; }
